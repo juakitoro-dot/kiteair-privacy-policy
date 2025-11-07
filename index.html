@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Política de Privacidad - KiteAir</title>
+  <style>
+    :root { --accent:#2563eb; --bg:#f8fafc; --card:#ffffff; --border:#e2e8f0; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin:0; background:var(--bg); color:#1e293b; }
+    header { background:linear-gradient(90deg,#1e3a8a,#2563eb); color:#fff; padding:40px 20px; text-align:center; }
+    h1 { margin:0 0 10px; font-size:clamp(1.8rem,4vw,2.6rem); }
+    .lang-switch { margin-top:10px; }
+    .lang-switch button { background:#fff; color:#1e3a8a; border:none; padding:8px 14px; margin:0 4px; border-radius:6px; cursor:pointer; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.15); }
+    .lang-switch button.active { background:#ffd700; color:#111827; }
+    main { max-width:900px; margin:-30px auto 50px; background:var(--card); padding:40px 30px; border-radius:14px; box-shadow:0 4px 12px rgba(0,0,0,.08); border:1px solid var(--border); }
+    h2 { color:var(--accent); margin-top:32px; font-size:1.35rem; }
+    h3 { margin-top:24px; font-size:1.1rem; color:#0f172a; }
+    p, li { line-height:1.55; }
+    ul { padding-left:22px; }
+    .section { margin-bottom:28px; }
+    footer { text-align:center; font-size:.85rem; color:#475569; margin-top:40px; }
+    .divider { height:2px; background:linear-gradient(90deg,#2563eb,#38bdf8); margin:40px 0; border-radius:2px; }
+    .flag { font-size:1.2rem; }
+    .contact-box { background:#eff6ff; border:1px solid #bfdbfe; padding:16px 18px; border-radius:10px; }
+    .muted { color:#64748b; font-size:.9rem; }
+    .list-tight li { margin-bottom:6px; }
+    .code { font-family:monospace; background:#e2e8f0; padding:2px 6px; border-radius:4px; font-size:.85rem; }
+    @media (max-width:640px){ main{padding:30px 20px;} header{padding:32px 16px;} }
+  </style>
+  <script>
+    function setLang(lang){
+      document.querySelectorAll('.policy-block').forEach(b=>b.style.display='none');
+      document.getElementById('policy-'+lang).style.display='block';
+      document.querySelectorAll('.lang-switch button').forEach(btn=>btn.classList.remove('active'));
+      document.querySelector('.lang-switch button[data-lang="'+lang+'"]').classList.add('active');
+      location.hash = lang;
+    }
+    window.addEventListener('DOMContentLoaded',()=>{
+      const initial = location.hash.replace('#','');
+      setLang(initial === 'en' ? 'en' : 'es');
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <h1>KiteAir Privacy Policy</h1>
+    <div class="lang-switch">
+      <button data-lang="es" onclick="setLang('es')">🇪🇸 Español</button>
+      <button data-lang="en" onclick="setLang('en')">🇬🇧 English</button>
+    </div>
+    <div class="muted">Última actualización / Last updated: Noviembre 2025</div>
+  </header>
+  <main>
+
+    <!-- Spanish Version -->
+    <div id="policy-es" class="policy-block">
+      <h2 class="flag">🇪🇸 Política de Privacidad — KiteAir</h2>
+      <div class="section">
+        <p>KiteAir (“la aplicación”, “nosotros”) respeta tu privacidad y se compromete a proteger tus datos personales. Esta política explica cómo recopilamos, usamos y protegemos tu información cuando utilizas la app.</p>
+      </div>
+
+      <h3>1. Datos que recopilamos</h3>
+      <ul class="list-tight">
+        <li><strong>Datos técnicos:</strong> modelo del dispositivo, sistema operativo, idioma y versión de la app.</li>
+        <li><strong>Datos de actividad:</strong> métricas de tus sesiones (saltos, altura, distancia, velocidad y duración).</li>
+        <li><strong>Ubicación GPS (opcional):</strong> utilizada únicamente para registrar rutas de navegación y estadísticas de vuelo.</li>
+        <li><strong>Datos de cuenta:</strong> solo si decides crear un perfil o guardar tu historial en la nube (correo electrónico o identificador anónimo).</li>
+      </ul>
+
+      <h3>2. Uso de los datos</h3>
+      <ul class="list-tight">
+        <li>Mostrar estadísticas personales y mejorar el rendimiento de la app.</li>
+        <li>Permitir la sincronización entre dispositivos (por ejemplo, reloj y móvil).</li>
+        <li>Crear rankings y desafíos (solo si el usuario los activa).</li>
+        <li>Analizar el uso de la app para futuras mejoras.</li>
+      </ul>
+
+      <h3>3. Compartición de datos</h3>
+      <p>KiteAir no vende ni comparte datos personales con terceros. Solo usamos servicios técnicos necesarios (por ejemplo, Firebase, Google Play Services o almacenamiento seguro en la nube).</p>
+
+      <h3>4. Retención y eliminación</h3>
+      <ul class="list-tight">
+        <li>Puedes eliminar tus datos personales en cualquier momento desde la app o solicitándolo a <a href="mailto:info@kickweb.es">info@kickweb.es</a>.</li>
+        <li>Si desinstalas la app, toda la información local se borra automáticamente.</li>
+      </ul>
+
+      <h3>5. Seguridad</h3>
+      <p>Aplicamos cifrado de datos en tránsito (HTTPS) y medidas para proteger tus estadísticas y ubicación.</p>
+
+      <h3>6. Consentimiento</h3>
+      <p>Al usar KiteAir, aceptas esta política de privacidad. Si no estás de acuerdo, te recomendamos no usar la app.</p>
+
+      <h3>7. Contacto</h3>
+      <div class="contact-box">
+        <p>Para ejercer tus derechos (acceso, rectificación, eliminación) puedes escribir a:</p>
+        <p>📧 <a href="mailto:info@kickweb.es">info@kickweb.es</a></p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- English Version -->
+    <div id="policy-en" class="policy-block" style="display:none">
+      <h2 class="flag">🇬🇧 Privacy Policy — KiteAir</h2>
+      <div class="section">
+        <p>KiteAir (“the app”, “we”, “us”) respects your privacy and is committed to protecting your personal data. This policy explains how we collect, use, and safeguard your information.</p>
+      </div>
+
+      <h3>1. Data we collect</h3>
+      <ul class="list-tight">
+        <li><strong>Technical data:</strong> device model, OS version, language, and app version.</li>
+        <li><strong>Activity data:</strong> session metrics (jumps, height, distance, speed, duration).</li>
+        <li><strong>GPS location (optional):</strong> used only to record ride paths and performance stats.</li>
+        <li><strong>Account data:</strong> if you choose to create a profile (email or anonymous ID).</li>
+      </ul>
+
+      <h3>2. How we use the data</h3>
+      <ul class="list-tight">
+        <li>Display personal statistics and improve app performance.</li>
+        <li>Enable synchronization between phone and watch.</li>
+        <li>Create leaderboards and challenges (if activated by user).</li>
+        <li>Analyze usage patterns to improve future versions.</li>
+      </ul>
+
+      <h3>3. Data sharing</h3>
+      <p>KiteAir does not sell or share personal data. We only use technical providers (e.g., Firebase, Google Play Services, or secure cloud storage).</p>
+
+      <h3>4. Data retention and deletion</h3>
+      <ul class="list-tight">
+        <li>You can delete your personal data anytime via the app or by contacting <a href="mailto:info@kickweb.es">info@kickweb.es</a>.</li>
+        <li>Uninstalling the app automatically removes all local data.</li>
+      </ul>
+
+      <h3>5. Security</h3>
+      <p>Data is encrypted in transit (HTTPS) and stored securely.</p>
+
+      <h3>6. Consent</h3>
+      <p>By using KiteAir, you agree to this Privacy Policy. If you disagree, please stop using the app.</p>
+
+      <h3>7. Contact</h3>
+      <div class="contact-box">
+        <p>For any privacy-related inquiries, contact:</p>
+        <p>📧 <a href="mailto:info@kickweb.es">info@kickweb.es</a></p>
+      </div>
+    </div>
+
+    <footer>
+      © 2025 KiteAir. Todos los derechos reservados / All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
