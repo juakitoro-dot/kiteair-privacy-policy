@@ -10,8 +10,7 @@
     header { background:linear-gradient(90deg,#1e3a8a,#2563eb); color:#fff; padding:40px 20px; text-align:center; }
     h1 { margin:0 0 10px; font-size:clamp(1.8rem,4vw,2.6rem); }
     .lang-switch { margin-top:10px; }
-    .lang-switch button { background:#fff; color:#1e3a8a; border:none; padding:8px 14px; margin:0 4px; border-radius:6px; cursor:pointer; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.15); }
-    .lang-switch button.active { background:#ffd700; color:#111827; }
+    .lang-switch a { background:#fff; color:#1e3a8a; text-decoration:none; padding:8px 14px; margin:0 4px; border-radius:6px; font-weight:600; box-shadow:0 1px 2px rgba(0,0,0,.15); display:inline-block; }
     main { max-width:900px; margin:-30px auto 50px; background:var(--card); padding:40px 30px; border-radius:14px; box-shadow:0 4px 12px rgba(0,0,0,.08); border:1px solid var(--border); }
     h2 { color:var(--accent); margin-top:32px; font-size:1.35rem; }
     h3 { margin-top:24px; font-size:1.1rem; color:#0f172a; }
@@ -24,31 +23,16 @@
     .contact-box { background:#eff6ff; border:1px solid #bfdbfe; padding:16px 18px; border-radius:10px; }
     .muted { color:#64748b; font-size:.9rem; }
     .list-tight li { margin-bottom:6px; }
-    .code { font-family:monospace; background:#e2e8f0; padding:2px 6px; border-radius:4px; font-size:.85rem; }
-    @media (max-width:640px){ main{padding:30px 20px;} header{padding:32px 16px;} }
   </style>
-  <script>
-    function setLang(lang){
-      document.querySelectorAll('.policy-block').forEach(b=>b.style.display='none');
-      document.getElementById('policy-'+lang).style.display='block';
-      document.querySelectorAll('.lang-switch button').forEach(btn=>btn.classList.remove('active'));
-      document.querySelector('.lang-switch button[data-lang="'+lang+'"]').classList.add('active');
-      location.hash = lang;
-    }
-    window.addEventListener('DOMContentLoaded',()=>{
-      const initial = location.hash.replace('#','');
-      setLang(initial === 'en' ? 'en' : 'es');
-    });
-  </script>
 </head>
 <body>
   <header>
     <h1>KiteAir Privacy Policy</h1>
     <div class="lang-switch">
-      <button data-lang="es" onclick="setLang('es')">🇪🇸 Español</button>
-      <button data-lang="en" onclick="setLang('en')">🇬🇧 English</button>
+      <a href="#policy-es">🇪🇸 Español</a>
+      <a href="#policy-en">🇬🇧 English</a>
     </div>
-    <div class="muted">Última actualización / Last updated: Julio 2026</div>
+    <div class="muted" style="margin-top: 15px;">Última actualización / Last updated: Julio 2026</div>
   </header>
   <main>
 
@@ -76,7 +60,7 @@
       </ul>
 
       <h3>3. Acceso a datos de UBICACIÓN</h3>
-      <p><strong>KiteAir recopila datos de UBICACIÓN para habilitar el seguimiento de tus rutas, velocidad y saltos en el agua, incluso cuando la aplicación está cerrada o no se está utilizando.</strong> Estos datos se utilizan exclusivamente para el registro de tu actividad deportiva y no se comparten con terceros con fines publicitarios.</p>
+      <p><strong>KiteAir recopila datos de ubicación para habilitar el seguimiento de tus rutas, velocidad y saltos en el agua, incluso cuando la aplicación está cerrada o no se está utilizando.</strong> Estos datos se utilizan exclusivamente para el registro de tu actividad deportiva y no se comparten con terceros con fines publicitarios.</p>
 
       <h3>4. Compartición de datos</h3>
       <p>KiteAir no vende ni comparte datos personales con terceros. Solo usamos servicios técnicos necesarios (por ejemplo, Firebase, Google Play Services o almacenamiento seguro en la nube).</p>
@@ -103,7 +87,7 @@
     <div class="divider"></div>
 
     <!-- English Version -->
-    <div id="policy-en" class="policy-block" style="display:none">
+    <div id="policy-en" class="policy-block">
       <h2 class="flag">🇬🇧 Privacy Policy — KiteAir</h2>
       <div class="section">
         <p>KiteAir (“the app”, “we”, “us”) respects your privacy and is committed to protecting your personal data. This policy explains how we collect, use, and safeguard your information.</p>
@@ -126,7 +110,7 @@
       </ul>
 
       <h3>3. Access to LOCATION data</h3>
-      <p><strong>KiteAir collects LOCATION data to enable the tracking of your routes, speed, and jumps on the water, even when the app is closed or not in use.</strong> This data is used exclusively to record your sports activity and is not shared with third parties for advertising purposes.</p>
+      <p><strong>KiteAir collects location data to enable the tracking of your routes, speed, and jumps on the water, even when the app is closed or not in use.</strong> This data is used exclusively to record your sports activity and is not shared with third parties for advertising purposes.</p>
 
       <h3>4. Data sharing</h3>
       <p>KiteAir does not sell or share personal data. We only use technical providers (e.g., Firebase, Google Play Services, or secure cloud storage).</p>
